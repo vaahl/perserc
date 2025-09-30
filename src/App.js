@@ -11,6 +11,9 @@ function App() {
           <h2>Welcome to my first web app in React!</h2>
           <p>I'm interested in improving my web dev skills</p>
         </section>
+        <section className="content"></section>
+          <h3>Link Video</h3>
+      
       </main>
     </div>
   );
