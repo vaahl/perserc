@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/vaahl/perserc/static/css/main.b1b91b7d.css",
+    "main.js": "/vaahl/perserc/static/js/main.2d2977e1.js",
+    "static/js/453.a7150713.chunk.js": "/vaahl/perserc/static/js/453.a7150713.chunk.js",
+    "index.html": "/vaahl/perserc/index.html",
+    "main.b1b91b7d.css.map": "/vaahl/perserc/static/css/main.b1b91b7d.css.map",
+    "main.2d2977e1.js.map": "/vaahl/perserc/static/js/main.2d2977e1.js.map",
+    "453.a7150713.chunk.js.map": "/vaahl/perserc/static/js/453.a7150713.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b1b91b7d.css",
+    "static/js/main.2d2977e1.js"
+  ]
+}
